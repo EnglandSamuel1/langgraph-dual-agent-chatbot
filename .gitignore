@@ -32,3 +32,7 @@ Thumbs.db
 # uv.lock
 # poetry.lock
 # Pipfile.lock
+
+# Graph visualization files
+graph.mmd
+*.mmd

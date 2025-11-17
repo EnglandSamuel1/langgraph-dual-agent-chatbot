@@ -1,7 +1,7 @@
 [project]
 name = "langgraph-agent"
 version = "0.1.0"
-description = "Add your description here"
+description = "Intelligent dual-agent chatbot system with automatic message classification and routing using LangGraph"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
